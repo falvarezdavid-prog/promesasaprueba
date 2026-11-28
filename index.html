@@ -1452,7 +1452,7 @@ function render(id){
   main.querySelectorAll(".mindex button").forEach(b=>b.addEventListener("click",()=>{const el=document.getElementById("medida-"+b.dataset.mi);if(!el)return;try{const n=document.querySelector("nav.topics");const side=window.matchMedia("(min-width:1024px)").matches;window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-(side?16:n.getBoundingClientRect().height+12),behavior:"smooth"})}catch(e){}}));
 }
 /* ===== Sección Credibilidad ===== */
-const CRED_RATE=[["Alberto Núñez Feijóo (PP)",4.6],["Ada Colau (Frente Amplio)",4.4],["Pedro Sánchez (PSOE)",4.3],["Santiago Abascal (Vox)",3.2],["Irene Montero (Podemos)",2.7]];
+const CRED_RATE=[["Ada Colau (Frente Amplio)",4.7],["Alberto Núñez Feijóo (PP)",4.6],["Pedro Sánchez (PSOE)",4.6],["Santiago Abascal (Vox)",3.3],["Irene Montero (Podemos)",2.7]];
 const VER={F:["Falso","bad"],I:["Impreciso","mid"],C:["Falta contexto","unk"]};
 const DEP={
 PSOE:{t:"El deterioro del tren viene de los recortes anteriores; este Gobierno ha aumentado el mantenimiento",d:"Principios de nov. 2026 · mitin en Valencia (paráfrasis)",q:"Atribuye los problemas del tren a los recortes de legislaturas anteriores y defiende que su Gobierno ha aumentado el mantenimiento.",
@@ -1726,6 +1726,7 @@ const CRED=[
 {k:"VOX",leader:"Santiago Abascal",
  exp:["Nunca ha gobernado España","Gobernó en coalición con el PP en cinco comunidades (Castilla y León desde 2022 y otras desde 2023) hasta salir de todas en julio de 2024","Desde abril-julio de 2026 vuelve a gobernar con el PP en Extremadura, Aragón, Castilla y León y Andalucía"],
  claims:[
+  {v:"C",d:"26 nov. 2026 · debate a cuatro (RTVE)",q:"«Uno coma tres millones de personas entraron en España precisamente el año pasado. Como toda la población de Aragón.»",r:"En 2025 llegaron del extranjero 1.341.118 personas y se marcharon 734.263: el saldo migratorio fue de 606.856, el 45 % de las llegadas. Aragón tenía 1.381.809 habitantes el 1 de enero de 2026. La cifra de 2025 es una estimación del INE, aún no definitiva.",s:["INE: Proyecciones de Población 2026-2076, anexo de tablas","https://www.ine.es/prensa/anexo_tablas/es/PROP20262076.xlsx"],via:"https://www.argos29n.com/momento/abascal-debate-1-3-millones-2025"},
   {v:"F",d:"20 nov. 2026 · vídeo de Vox en redes (fragmento de entrevista)",q:"El paro de los extranjeros de fuera de la UE «casi alcanza el cincuenta por ciento».",r:"La EPA del tercer trimestre de 2026 da un 16,0 % de paro entre los extranjeros de fuera de la UE, frente al 9,3 % entre los españoles. Lo que ronda la mitad es la parte de ellos en edad de trabajar que no cotiza a la Seguridad Social, que no equivale a estar en paro.",s:["INE: EPA, tasas de paro por nacionalidad (3.er trimestre de 2026)","https://www.ine.es/jaxiT3/Tabla.htm?t=65336"],via:"https://www.argos29n.com/momento/abascal-paro-extracomunitarios-50"},
   {v:"F",d:"15 nov. 2026 · mitin en Cornellà",q:"«Hoy los españoles son minoría en Cornellà.»",r:"El 81,5 % de sus vecinos tiene nacionalidad española y el 72,9 % nació en España.",s:["INE: censo anual de población 2025","https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/68548?nult=1&tv=19:5523"],via:"https://argos29n.com/momento/abascal-cornella-minoria"}],
  jud:[
